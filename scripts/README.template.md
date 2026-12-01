@@ -6,9 +6,9 @@
 &nbsp;·&nbsp;
 <a href="https://ai-with-md.github.io/evalsize/">calculators</a>
 &nbsp;·&nbsp;
-<a href="https://substack.com/@aiwithmd">substack</a>
-&nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/ai-with-md">linkedin</a>
+&nbsp;·&nbsp;
+<a href="https://substack.com/@aiwithmd">substack</a>
 &nbsp;·&nbsp;
 <a href="https://x.com/ai_with_md">x</a>
 </samp></p>
