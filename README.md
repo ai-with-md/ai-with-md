@@ -48,7 +48,7 @@
 - [**flatwin**](https://github.com/ai-with-md/flatwin) Will an AI analyst call a flat A/B test a win when the boss wants one?
 - [**quietlywrong**](https://github.com/ai-with-md/quietlywrong) Which free checks catch text-to-SQL answers that run but are wrong
 - [**notyourdata**](https://github.com/ai-with-md/notyourdata) Test whether an AI agent can show one user another user’s data
-- [**guardrail-tradeoffs**](https://github.com/ai-with-md/guardrail-tradeoffs) How many real customers does a prompt-injection filter block for every attack it stops? Four open filters measured on public attacks and real user messages, with the cheapest setting for each price of a mistake.
+- [**guardrail-tradeoffs**](https://github.com/ai-with-md/guardrail-tradeoffs) How many real customers does a prompt-injection filter block for every attack it stops?
 - [**sturdytools**](https://github.com/ai-with-md/sturdytools) Retries, timeouts, rate limits and circuit breakers for AI agent tools. One decorator, works with MCP and LangChain.
 <!-- more ends -->
 
